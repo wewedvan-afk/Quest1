@@ -1,0 +1,7 @@
+Задание 5: Редактирование конфигурации двери
+Использованный редактор: nano
+Выполненные команды:
+1. nano door_management_files/door_configuration/door_1.conf
+2. Изменено: STATUS: CLOSED -> STATUS: OPEN
+3. Сохранение: Ctrl+O
+4. Выход: Ctrl+X
