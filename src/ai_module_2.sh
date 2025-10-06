@@ -1,5 +1,6 @@
 #!/bin/bash
 
+index=0
 
 $index 
 while IFS= read -r line
